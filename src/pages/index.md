@@ -124,13 +124,13 @@ feature on WebGPU.
 
 ### Optional NPM modules
 
-| Module                                                                             | Purpose |
-|------------------------------------------------------------------------------------|---|
-| [node-openxr-demo-scene](https://github.com/kirknock/node-openxr-demo-scene)       | Demo application showing the stack end to end. |
+| Module                                                                      | Purpose |
+|-----------------------------------------------------------------------------|---|
+| [node-openxr-demo-scene](https://github.com/kirknock/node-openxr-demo-scene) | Demo application showing the stack end to end. |
 | [node-openxr-monado-remote](https://github.com/kirknock/node-openxr-monado-remote) | Alternative GUI for Monado's remote driver, used from a web browser. It connects to the driver on `127.0.0.1` and sets HMD and controller poses and inputs through the driver's existing API, without a keyboard. Similar to [remote-mndset](https://github.com/kwahoo2/remote-mndset). |
-| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)               | Keyboard and mouse input from the Linux desktop, passed into the XR scene. |
-| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source)   | Receives video feeds over WebSocket (custom protocol) and shows them as textures. |
-| [node-openxr-headless](TBD)                                                        | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
+| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)        | Keyboard and mouse input from the Linux desktop, passed into the XR scene. |
+| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source) | Receives video feeds over WebSocket (custom protocol) and shows them as textures. |
+| node-openxr-headless                                                        | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
 
 See [node-openxr-android-camera-server](https://github.com/kirknock/node-openxr-android-camera-server) for example of video source server (Android 12+) to provide source of video stream. 
 
