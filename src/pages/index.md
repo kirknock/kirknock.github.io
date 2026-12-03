@@ -77,6 +77,21 @@ are such clients, and so is our [node-openxr-monado-remote](https://github.com/k
 Two rendering backends are available and both are stable: **WebGL2** (`node-openxr-webgl`) and
 **WebGPU** (`node-openxr-webgpu` on Dawn). WebGL2 is the default for wider compatibility.
 
+### Demo project
+
+| Module                                                                      | Purpose |
+|-----------------------------------------------------------------------------|---|
+| [node-openxr-demo-scene](https://github.com/kirknock/node-openxr-demo-scene) | Demo application showing the stack end to end. |
+
+### Better navigation for remote driver
+
+| Module                                                                      | Purpose |
+|-----------------------------------------------------------------------------|---|
+| [node-openxr-monado-remote](https://github.com/kirknock/node-openxr-monado-remote) | Alternative GUI for Monado's remote driver, used from a web browser. It connects to the driver on `127.0.0.1` and sets HMD and controller poses and inputs through the driver's existing API, without a keyboard. Similar to [remote-mndset](https://github.com/kwahoo2/remote-mndset). |
+
+### Babylon.js tests
+
+- See [xr-babylonjs-verify](https://github.com/kirknock/xr-babylonjs-verify)
 
 ### Reasons for this approach
 
@@ -115,7 +130,7 @@ frame, so the WebXR surface is what IWER provides, limited to what OpenXR can ba
 | WebGL2 `XRWebGLLayer` | ✅ WebGL2 backend |
 | `hit-test`, `anchors`, `depth-sensing`, `dom-overlay`, plane/mesh detection | ❌ Not supported |
 | `hand-tracking`, eye gaze, transient/screen input | ❌ Not supported |
-| `bounded-floor`, `unbounded` | ❌ Non supported
+| `bounded-floor`, `unbounded` | ❌ Not supported |
 | `supportedFrameRates` / `updateTargetFrameRate`, `visibilityState` | ❌ Not supported |
 
 The demo app enters `immersive-ar` when it is offered, otherwise `immersive-vr`, always with `local-floor`.
@@ -126,8 +141,6 @@ feature on WebGPU.
 
 | Module                                                                      | Purpose |
 |-----------------------------------------------------------------------------|---|
-| [node-openxr-demo-scene](https://github.com/kirknock/node-openxr-demo-scene) | Demo application showing the stack end to end. |
-| [node-openxr-monado-remote](https://github.com/kirknock/node-openxr-monado-remote) | Alternative GUI for Monado's remote driver, used from a web browser. It connects to the driver on `127.0.0.1` and sets HMD and controller poses and inputs through the driver's existing API, without a keyboard. Similar to [remote-mndset](https://github.com/kwahoo2/remote-mndset). |
 | [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)        | Keyboard and mouse input from the Linux desktop, passed into the XR scene. |
 | [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source) | Receives video feeds over WebSocket (custom protocol) and shows them as textures. |
 | node-openxr-headless                                                        | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |

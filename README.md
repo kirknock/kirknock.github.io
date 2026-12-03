@@ -6,7 +6,7 @@ Documentation site for kirknock's OpenXR tools, built with [Docusaurus](https://
 
 - `docs/`: documentation pages (Markdown/MDX); the sidebar is generated from the folder structure.
 - `blog/`: blog posts (`YYYY-MM-DD-slug.md` or a folder with `index.md`); authors in `blog/authors.yml`, tags in `blog/tags.yml`.
-- `src/pages/`: standalone pages (the home page is `index.tsx`).
+- `src/pages/`: standalone pages (the home page is `index.md`).
 - `static/`: files copied as is (images, favicon).
 - `docusaurus.config.ts`: site title, navbar, footer.
 
