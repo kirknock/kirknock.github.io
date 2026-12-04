@@ -66,6 +66,8 @@ are such clients, and so is our [node-openxr-monado-remote](https://github.com/k
 
 ### Core NPM modules
 
+Latest version: 0.3.9
+
 | Module                                                           | Purpose |
 |------------------------------------------------------------------|---|
 | [node-openxr-core](https://github.com/kirknock/node-openxr-core) | OpenXR session, frame loop and input bindings for Node.js. It exposes them as a WebXR-compatible `navigator.xr`, built on [IWER](https://github.com/meta-quest/immersive-web-emulation-runtime) (Immersive Web Emulation Runtime). |
@@ -91,7 +93,7 @@ Two rendering backends are available and both are stable: **WebGL2** (`node-open
 
 ### Babylon.js tests
 
-- See [xr-babylonjs-verify](https://github.com/kirknock/xr-babylonjs-verify)
+- See [xr-babylonjs-verify](https://github.com/kirknock/xr-babylonjs-verify) for more details about testing (use Babylon.js to use WebGL2 and WebGPU via Koffi binding)
 
 ### Reasons for this approach
 
@@ -139,11 +141,12 @@ feature on WebGPU.
 
 ### Optional NPM modules
 
-| Module                                                                      | Purpose |
-|-----------------------------------------------------------------------------|---|
-| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)        | Keyboard and mouse input from the Linux desktop, passed into the XR scene. |
-| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source) | Receives video feeds over WebSocket (custom protocol) and shows them as textures. |
-| node-openxr-headless                                                        | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
+| Module                                                                               | Purpose                                                                                                |
+|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)                 | Keyboard and mouse input from the Linux desktop, passed into the XR scene.                             |
+| [node-openxr-inputs-layouts](https://github.com/kirknock/node-openxr-inputs-layouts) | Keyboard Layout change event the Linux desktop, passed into the XR scene.                              |
+| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source)     | Receives video feeds over WebSocket (custom protocol) and shows them as textures.                      |
+| node-openxr-headless                                                                 | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
 
 See [node-openxr-android-camera-server](https://github.com/kirknock/node-openxr-android-camera-server) for example of video source server (Android 12+) to provide source of video stream. 
 
