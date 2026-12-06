@@ -30,13 +30,13 @@ and streamed to a standalone headset with WiVRn.
 A 360° photo of the stack running. Drag to look around, or press the VR button to view it in a headset.
 
 <iframe
-  src="/vr/node-openxr-headless.html"
+  src="/vr/node-openxr-sample.html"
   title="Node.js OpenXR sample, 360° photo"
   allow="xr-spatial-tracking; fullscreen"
   style={{width: '100%', aspectRatio: '16 / 9', border: 0, borderRadius: 8}}
 />
 
-[Open full screen](pathname:///vr/node-openxr-headless.html) (best in a headset browser) · [Full-resolution photo, 8192×4096](pathname:///img/node-openxr-headless.jpg)
+[Open full screen](pathname:///vr/node-openxr-sample.html) (best in a headset browser) · [Full-resolution photo, 8192×4096](pathname:///img/node-openxr-sample-8k.jpg)
 
 ## Run on VR headset and Linux Desktop
 
