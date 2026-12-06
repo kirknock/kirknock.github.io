@@ -36,7 +36,7 @@ A 360° photo of the stack running. Drag to look around, or press the VR button 
   style={{width: '100%', aspectRatio: '16 / 9', border: 0, borderRadius: 8}}
 />
 
-[Open full screen](pathname:///vr/node-openxr-sample.html) (best in a headset browser) · [Full-resolution photo, 8192×4096](pathname:///img/node-openxr-sample-8k.jpg)
+[Open full screen](pathname:///vr/node-openxr-sample.html) (best in a headset browser) · [Full-resolution photo, 8192×4096](pathname:///img/node-openxr-headless.jpg)
 
 ## Run on VR headset and Linux Desktop
 
