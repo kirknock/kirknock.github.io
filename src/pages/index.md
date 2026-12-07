@@ -141,14 +141,21 @@ feature on WebGPU.
 
 ### Optional NPM modules
 
-| Module                                                                               | Purpose                                                                                                |
-|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)                 | Keyboard and mouse input from the Linux desktop, passed into the XR scene.                             |
-| [node-openxr-inputs-layouts](https://github.com/kirknock/node-openxr-inputs-layouts) | Keyboard Layout change event the Linux desktop, passed into the XR scene.                              |
-| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source)     | Receives video feeds over WebSocket (custom protocol) and shows them as textures.                      |
-| node-openxr-headless                                                                 | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
+| Module                                                                                           | Purpose                                                                                                |
+|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| [node-openxr-inputs](https://github.com/kirknock/node-openxr-inputs)                             | Keyboard and mouse input from the Linux desktop, passed into the XR scene.                             |
+| [node-openxr-inputs-layouts](https://github.com/kirknock/node-openxr-inputs-layouts)             | Keyboard Layout change event the Linux desktop, passed into the XR scene.                              |
+| [node-openxr-video-source](https://github.com/kirknock/node-openxr-video-source)                 | Receives video feeds over WebSocket (custom protocol) and shows them as textures.                      |
+| [node-openxr-headless](https://github.com/kirknock/node-openxr-headless)                         | Renders web pages with a headless browser (Puppeteer) and shows them, interactively, inside the scene. |
 
-See [node-openxr-android-camera-server](https://github.com/kirknock/node-openxr-android-camera-server) for example of video source server (Android 12+) to provide source of video stream. 
+
+### Optional Android App
+
+| Module                                                                                           | Purpose                                                             |
+|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|
+| [node-openxr-android-camera-server](https://github.com/kirknock/node-openxr-android-camera-server) | Video source server (Android 12+) to provide source of video stream.|
+
+ 
 
 ## Reference development environment
 
